@@ -115,6 +115,9 @@ pytest                                     # 139 tests
   predicts value beyond rating.
 - **A live portal board:** rank incoming transfers by the model's value estimate against
   their rating, and track how the picks turn out.
+- Transfer-adjusted ratings could feed my [CFB season simulator](https://github.com/BraydenWhitfield/cfb-season-sim),
+  whose 2025 backtest missed on conference titles partly because last year's ratings
+  ignore roster turnover.
 
 ---
 Built with Claude Code as an AI pair programmer; I directed the analysis design, made the
